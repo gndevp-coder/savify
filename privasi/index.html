@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Kebijakan Privasi — Savify</title>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<main>
+<p class="wordmark">Savify</p>
+<p class="overline">KEBIJAKAN PRIVASI</p>
+<h1>Kebijakan Privasi Savify</h1>
+<p class="meta">Versi <span id="policy-version">2026-12-06</span> · Berlaku untuk aplikasi Savify dan halaman
+<a href="../hapus-akun/">Hapus akun</a>.</p>
+
+<div class="card">
+<p>Savify adalah buku kas keluarga: satu catatan keuangan bersama untuk satu rumah tangga. Kebijakan ini menjelaskan
+data pribadi apa yang disimpan Savify, untuk apa, di mana, siapa yang dapat melihatnya, berapa lama disimpan, dan
+hak Anda atas data itu, sesuai Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP).</p>
+</div>
+
+<h2 id="pengelola">1. Pengelola data</h2>
+<p>Pengendali data pribadi Savify adalah <strong>Muhammad Ghibran</strong>. Untuk pertanyaan tentang data pribadi,
+permintaan atas hak Anda, atau penghapusan akun, hubungi
+<a href="mailto:gndevp@gmail.com">gndevp@gmail.com</a>.</p>
+
+<h2 id="data">2. Data yang disimpan</h2>
+<h3>Akun</h3>
+<ul>
+<li>Alamat email dan kata sandi. Kata sandi disimpan oleh Supabase Auth dalam bentuk hash; Savify tidak pernah
+melihat atau menyimpan kata sandi Anda.</li>
+<li>Nama profil, serta data yang Anda isi saat mendaftar (nama, dan nama keluarga atau kode undangan).</li>
+<li>Waktu Anda menyetujui kebijakan ini dan versi kebijakan yang Anda setujui.</li>
+</ul>
+<h3>Keluarga dan catatan keuangan</h3>
+<ul>
+<li>Nama keluarga, anggota keluarga beserta nama tampilan, peran (Owner, Member, Viewer) dan hubungannya, serta kode
+undangan.</li>
+<li>Akun kas dan pos dana, kategori, transaksi (jumlah, kategori, merchant, catatan, nomor referensi, waktu, dan siapa
+yang mencatat), rencana dan budget, transaksi rutin, pengingat, notifikasi keluarga, dan tanda notifikasi yang sudah
+Anda baca.</li>
+<li>Catatan keuangan termasuk data pribadi yang bersifat spesifik menurut UU PDP (data keuangan pribadi). Savify
+hanya memakainya untuk menjalankan buku kas keluarga Anda.</li>
+</ul>
+<h3>Perangkat dan keamanan</h3>
+<ul>
+<li>Nama atau model perangkat, platform, dan versi sistem operasi setiap instalasi aplikasi.</li>
+<li>Token notifikasi push perangkat (Firebase Cloud Messaging).</li>
+<li>Sesi masuk: Supabase Auth mencatat alamat IP dan user agent setiap sesi, serta catatan audit masuk dan keluar
+(email dan alamat IP).</li>
+<li>Log keamanan akun Anda, misalnya masuk, ganti kata sandi, perangkat baru, sesi yang diakhiri, ekspor data, dan
+perubahan kunci aplikasi oleh Owner atau Member.</li>
+<li>Pilihan "Notifikasi transaksi otomatis".</li>
+</ul>
+<h3>File ekspor</h3>
+<p>File CSV ("Ekspor catatan") dan JSON ("Unduh data saya") yang Anda minta. Tautan unduhnya berlaku 15 menit, dan
+file dihapus otomatis, paling lama 24 jam setelah dibuat.</p>
+<h3>Di perangkat Anda</h3>
+<p>Aplikasi menyimpan salinan data keluarga di perangkat agar tetap dapat dipakai tanpa internet, pengaturan kunci
+aplikasi (PIN disimpan sebagai hash, atau biometrik dari sistem perangkat), dan pengingat lokal. PIN, data
+biometrik, dan pengingat lokal tidak dikirim ke server. Saat Owner atau Member mengubah pengaturan kunci aplikasi,
+hanya catatan perubahannya (alasan dan nama pengaturan yang berubah, tanpa PIN) yang masuk ke log keamanan akun.</p>
+<h3>Yang tidak dikumpulkan</h3>
+<p>Savify tidak mengumpulkan lokasi, kontak, foto, rekaman suara, atau isi kamera. Versi ini tidak memakai
+kecerdasan buatan (AI), iklan, analitik, atau pelaporan crash, dan Savify tidak menjual data Anda.</p>
+
+<h2 id="tujuan">3. Untuk apa data dipakai, dan dasar pemrosesannya</h2>
+<ul>
+<li>Menjalankan buku kas keluarga: menyimpan catatan dan menyinkronkannya ke perangkat anggota keluarga.</li>
+<li>Akun dan masuk, serta keamanan: sesi, perangkat terhubung, log keamanan, dan pencegahan penyalahgunaan.</li>
+<li>Mengirim notifikasi yang Anda aktifkan.</li>
+<li>Membuat file ekspor yang Anda minta.</li>
+</ul>
+<p>Dasar pemrosesannya adalah persetujuan eksplisit Anda saat mendaftar dan pelaksanaan layanan yang Anda minta
+(UU PDP Pasal 20). Data tidak dipakai untuk iklan, profil pemasaran, atau keputusan otomatis.</p>
+
+<h2 id="penerima">4. Siapa yang dapat melihat data Anda</h2>
+<ul>
+<li><strong>Anggota keluarga Anda</strong>, sesuai perannya. Viewer hanya dapat membaca. Log keamanan, perangkat, dan
+sesi Anda hanya dapat dilihat oleh Anda sendiri di aplikasi.</li>
+<li><strong>Pengelola</strong>, untuk pemeliharaan, pemulihan cadangan, dan menjawab permintaan Anda.</li>
+<li><strong>Supabase</strong> (database, autentikasi, dan penyimpanan file), sebagai pemroses data atas nama
+pengelola. Server Supabase untuk Savify berada di Sydney, Australia.</li>
+<li><strong>Google (Firebase Cloud Messaging)</strong>, yang mengirim notifikasi push ke perangkat Anda. Google
+menerima token perangkat serta judul dan isi singkat setiap notifikasi.</li>
+</ul>
+<p>Savify tidak membagikan data Anda kepada pihak lain, kecuali bila diwajibkan oleh peraturan perundang-undangan.</p>
+
+<h2 id="luar-negeri">5. Penyimpanan di luar Indonesia</h2>
+<p>Data Savify disimpan di server Supabase di Sydney, Australia, dan notifikasi push melewati infrastruktur Google.
+Dengan menyetujui kebijakan ini saat mendaftar, Anda menyetujui transfer data pribadi ke luar wilayah Indonesia
+untuk tujuan di atas (UU PDP Pasal 56). Data dikirim melalui koneksi terenkripsi (HTTPS).</p>
+
+<h2 id="retensi">6. Berapa lama data disimpan</h2>
+<ul>
+<li>Data akun dan catatan disimpan selama akun Anda ada.</li>
+<li>File ekspor dihapus paling lama 24 jam setelah dibuat.</li>
+<li>Cadangan database dienkripsi dan disimpan: 7 harian, 4 mingguan, dan 12 bulanan. Data yang sudah dihapus masih
+ada di cadangan sampai cadangan itu terhapus, yaitu sekitar satu tahun (sebulan lebih lama untuk setiap cadangan
+bulanan yang terlewat). Cadangan hanya dipakai untuk memulihkan layanan setelah bencana.</li>
+<li>Supabase juga menyimpan catatan masuk dan keluar di log platformnya sampai masa simpan log itu habis; pengelola
+tidak dapat menghapusnya lebih awal.</li>
+</ul>
+
+<h2 id="hapus-akun">7. Menghapus akun</h2>
+<p>Anda dapat menghapus akun kapan saja di aplikasi (Pengaturan → Privasi &amp; keamanan → Hapus akun) atau di halaman
+<a href="../hapus-akun/">Hapus akun</a>, dengan kata sandi dan frasa konfirmasi. Penghapusan langsung berlaku dan
+tidak dapat dibatalkan.</p>
+<p><strong>Yang dihapus:</strong> akun dan profil Anda, waktu persetujuan, perangkat dan instalasi, sesi masuk, log
+keamanan, pilihan notifikasi, file ekspor beserta catatannya, undangan yang Anda buat, tanda notifikasi yang sudah
+Anda baca, notifikasi yang ditujukan hanya kepada Anda, dan catatan audit masuk Anda di Supabase Auth.</p>
+<p><strong>Yang tetap:</strong> catatan keluarga yang pernah Anda catat (transaksi, rencana, transaksi rutin, dan
+pengingat) tetap ada untuk anggota lain, dengan nama Anda di keluarga diikuti "(mantan anggota)". Notifikasi untuk
+seluruh keluarga juga tetap ada.</p>
+<p>Bila Anda anggota aktif terakhir di keluarga, keluarga itu beserta seluruh catatannya ikut dihapus. Bila Anda
+satu-satunya owner dan masih ada anggota lain, Anda memilih anggota yang menggantikan peran owner.</p>
+<p>Savify menyimpan penanda berisi hanya ID akun dan waktu penghapusan, tanpa data pribadi lain, agar akun yang
+sudah dihapus tidak dikembalikan bila cadangan dipulihkan.</p>
+
+<h2 id="hak">8. Hak Anda</h2>
+<ul>
+<li>Mendapat informasi tentang pemrosesan data Anda, seperti dalam kebijakan ini.</li>
+<li>Memperbaiki data: nama profil dapat diubah di aplikasi; untuk data lain, hubungi pengelola.</li>
+<li>Mengakses dan mendapat salinan data dalam format yang umum: "Unduh data saya" (JSON) dan "Ekspor catatan"
+(CSV) di aplikasi.</li>
+<li>Menghapus data dengan menghapus akun (bagian 7).</li>
+<li>Menarik persetujuan. Karena Savify tidak dapat berjalan tanpa data akun, persetujuan ditarik dengan menghapus
+akun.</li>
+<li>Meminta penundaan atau pembatasan pemrosesan, dan mengajukan keberatan, melalui email pengelola.</li>
+</ul>
+<p>Pengelola menanggapi permintaan yang dikirim ke <a href="mailto:gndevp@gmail.com">gndevp@gmail.com</a> paling lambat
+3 x 24 jam sejak permintaan diterima, sesuai UU PDP. Untuk melindungi akun Anda, kirim permintaan dari alamat email
+akun Anda.</p>
+
+<h2 id="keamanan">9. Keamanan</h2>
+<ul>
+<li>Semua data dikirim melalui koneksi terenkripsi (HTTPS).</li>
+<li>Database membatasi akses per keluarga dan per peran, sehingga satu keluarga tidak dapat membaca data keluarga
+lain.</li>
+<li>Kunci aplikasi (PIN atau biometrik) dapat melindungi aplikasi di perangkat Anda.</li>
+<li>Cadangan dienkripsi sebelum disimpan, dan kunci pembukanya hanya dipegang pengelola.</li>
+</ul>
+<p>Bila terjadi kegagalan pelindungan data pribadi, pengelola memberi tahu Anda secara tertulis paling lambat 3 x 24
+jam, sesuai UU PDP Pasal 46.</p>
+
+<h2 id="usia">10. Usia pengguna</h2>
+<p>Savify untuk pengguna berusia 18 tahun atau lebih. Saat mendaftar Anda menyatakan berusia 18 tahun atau lebih.
+Jangan mengundang anak sebagai anggota keluarga. Bila Anda mengetahui ada akun milik anak, hubungi pengelola agar
+akun itu dihapus.</p>
+
+<h2 id="perubahan">11. Perubahan kebijakan</h2>
+<p>Setiap perubahan kebijakan ini mendapat nomor versi baru di halaman ini. Bila Savify menambahkan fitur yang
+mengubah cara data diproses, misalnya fitur AI, kebijakan ini diperbarui sebelum fitur itu tersedia.</p>
+
+<footer>Savify · Pengelola: Muhammad Ghibran · <a href="mailto:gndevp@gmail.com">gndevp@gmail.com</a> ·
+<a href="../hapus-akun/">Hapus akun</a></footer>
+</main>
+</body>
+</html>

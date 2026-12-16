@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://cwbkflvexewjptqjgfqa.supabase.co; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="savify-supabase-url" content="https://cwbkflvexewjptqjgfqa.supabase.co">
+<meta name="savify-supabase-anon-key" content="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImN3YmtmbHZleGV3anB0cWpnZnFhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODY0NjY3MzIsImV4cCI6MjEwMjA0MjczMn0.8NsS84ZlRxU6Krl5Qf7UhE95NJ3zElV3kvrMosv-t58">
+<title>Hapus akun — Savify</title>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<main>
+<p class="wordmark">Savify</p>
+<p class="overline danger">TINDAKAN PERMANEN</p>
+<h1>Hapus akun</h1>
+<p>Di halaman ini Anda dapat menghapus akun Savify secara permanen, sama seperti menu Hapus akun di aplikasi
+(Pengaturan → Privasi &amp; keamanan → Hapus akun).</p>
+<ul>
+<li>Akun, profil, perangkat, sesi masuk, log keamanan, dan file ekspor Anda dihapus saat itu juga.</li>
+<li>Catatan keluarga yang pernah Anda catat tetap ada untuk anggota lain, dengan nama Anda di keluarga diikuti
+“(mantan anggota)”.</li>
+<li>Bila Anda anggota aktif terakhir di keluarga, keluarga itu beserta seluruh catatannya ikut dihapus.</li>
+<li>Bila Anda satu-satunya owner dan masih ada anggota lain, Anda memilih anggota yang menggantikan Anda.</li>
+<li>Penghapusan tidak dapat dibatalkan.</li>
+</ul>
+<p>Rinciannya ada di <a href="../privasi/#hapus-akun">Kebijakan Privasi</a>.</p>
+
+<noscript><p class="card notice">Halaman ini memerlukan JavaScript. Anda juga dapat menghapus akun lewat aplikasi
+Savify.</p></noscript>
+
+<p id="unavailable" class="card notice" hidden>Halaman ini belum dapat dipakai. Hapus akun lewat aplikasi Savify,
+atau kirim email ke <a href="mailto:gndevp@gmail.com">gndevp@gmail.com</a> dari alamat email akun Anda.</p>
+
+<p id="framed" class="card warning" hidden>Untuk keamanan, buka halaman ini langsung di peramban:
+gndevp-coder.github.io/savify/hapus-akun/</p>
+
+<form id="step-signin" hidden novalidate>
+<h2>Masuk ke akun yang akan dihapus</h2>
+<label for="email">Email</label>
+<input id="email" name="email" type="email" autocomplete="email" spellcheck="false" autocapitalize="off" required>
+<label for="password">Kata sandi saat ini</label>
+<input id="password" name="password" type="password" autocomplete="current-password" spellcheck="false" autocapitalize="off" placeholder="Kata sandi akun" required>
+<p id="signin-error" class="error" role="alert" hidden></p>
+<button id="signin-button" class="primary" type="submit">Masuk</button>
+</form>
+
+<form id="step-confirm" hidden novalidate>
+<div class="card warning"><p id="warning" hidden></p></div>
+<section id="successor" hidden>
+<h2 class="overline">Owner pengganti wajib</h2>
+<div class="card"><p id="successor-explainer" hidden></p></div>
+<ul id="successor-chips" class="chips"></ul>
+</section>
+<label for="phrase">Ketik <strong>HAPUS AKUN SAYA</strong> untuk konfirmasi</label>
+<input id="phrase" name="phrase" type="text" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="HAPUS AKUN SAYA">
+<p id="confirm-error" class="error" role="alert" hidden></p>
+<button id="confirm-button" class="danger" type="submit" disabled>Hapus akun permanen</button>
+<button id="cancel-button" class="secondary" type="button">Batal</button>
+</form>
+
+<p id="done" class="card positive" role="status" hidden></p>
+
+<footer>Savify · Pengelola: Muhammad Ghibran · <a href="../privasi/">Kebijakan Privasi</a></footer>
+</main>
+<script src="../vendor/supabase-js-2.119.2/supabase.js" integrity="sha384-A97u3Qnt9GZHURO9YJZRe7VQgGUeFzcv6I1oIGnUTxQrCxnpQMwR0/G8F2zt9abZ"></script>
+<script type="module" src="./hapus-akun.js"></script>
+</body>
+</html>

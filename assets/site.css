@@ -1,0 +1,260 @@
+/*
+ * Savify public pages (FR-12; plan docs/superpowers/plans/2026-12-07-p1-fr12-site-and-store-docs.md (h)).
+ * Every colour below is a design.md §2.1 token, named in kebab case; test/site/site_pages_test.dart
+ * compares each value with design.md and refuses a hex colour anywhere else in this file.
+ */
+:root {
+  --ink: #0E0F0C;
+  --surface: #FFFFFF;
+  --background: #EDEFE9;
+  --text-secondary: #575A57;
+  --text-muted: #8A918D;
+  --border: #D8DDD5;
+  --forest: #163300;
+  --lime: #9FE870;
+  --lime-soft: #B8F58F;
+  --lime-tint: #E2F6D5;
+  --hairline: #E7EAE5;
+  --green: #237A57;
+  --red: #D03238;
+  --red-tint: #FAE3DD;
+  --amber: #A6822B;
+  --amber-tint: #F5EBD3;
+  --button-secondary: #F4F6F1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+.wordmark {
+  margin: 0 0 24px;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+  color: var(--forest);
+}
+
+.overline {
+  margin: 0 0 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--forest);
+}
+
+.overline.danger {
+  color: var(--red);
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+h2 {
+  margin: 32px 0 8px;
+  font-size: 20px;
+  line-height: 1.3;
+  letter-spacing: -0.4px;
+}
+
+h3 {
+  margin: 20px 0 4px;
+  font-size: 16px;
+}
+
+p,
+ul,
+ol {
+  margin: 0 0 12px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+a {
+  color: var(--forest);
+  font-weight: 600;
+}
+
+.meta {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.card {
+  margin: 16px 0;
+  padding: 16px 20px;
+  background: var(--surface);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(14, 15, 12, 0.06);
+}
+
+.card.warning {
+  background: var(--red-tint);
+  box-shadow: none;
+}
+
+.card.positive {
+  background: var(--lime-tint);
+  box-shadow: none;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th,
+td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--hairline);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  color: var(--text-secondary);
+  font-weight: 700;
+}
+
+label {
+  display: block;
+  margin: 16px 0 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+input[aria-invalid="true"] {
+  border-color: var(--red);
+}
+
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
+}
+
+button {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  padding: 16px;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button.primary {
+  background: linear-gradient(135deg, var(--lime), var(--lime-soft));
+  color: var(--ink);
+}
+
+button.danger {
+  background: var(--red-tint);
+  color: var(--red);
+}
+
+button.secondary {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+button:disabled {
+  background: var(--button-secondary);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chips button {
+  width: auto;
+  margin: 0;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.chips button[aria-pressed="true"] {
+  border-color: var(--forest);
+  background: var(--lime-tint);
+}
+
+.error {
+  margin: 8px 0 0;
+  color: var(--red);
+  font-size: 13px;
+}
+
+.notice {
+  color: var(--text-secondary);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+footer {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid var(--hairline);
+  color: var(--text-muted);
+  font-size: 13px;
+}
