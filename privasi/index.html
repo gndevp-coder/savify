@@ -13,7 +13,7 @@
 <p class="wordmark">Savify</p>
 <p class="overline">KEBIJAKAN PRIVASI</p>
 <h1>Kebijakan Privasi Savify</h1>
-<p class="meta">Versi <span id="policy-version">2026-12-06</span> · Berlaku untuk aplikasi Savify dan halaman
+<p class="meta">Versi <span id="policy-version">2026-12-16</span> · Berlaku untuk aplikasi Savify dan halaman
 <a href="../hapus-akun/">Hapus akun</a>.</p>
 
 <div class="card">
@@ -86,13 +86,19 @@ sesi Anda hanya dapat dilihat oleh Anda sendiri di aplikasi.</li>
 pengelola. Server Supabase untuk Savify berada di Sydney, Australia.</li>
 <li><strong>Google (Firebase Cloud Messaging)</strong>, yang mengirim notifikasi push ke perangkat Anda. Google
 menerima token perangkat serta judul dan isi singkat setiap notifikasi.</li>
+<li><strong>Google (Gmail)</strong>, yang mengirim email akun Savify, misalnya email konfirmasi pendaftaran dan email
+untuk mengatur ulang kata sandi. Google menerima alamat email Anda serta isi email itu, dan menyimpan salinannya di
+akun Gmail pengirim.</li>
 </ul>
 <p>Savify tidak membagikan data Anda kepada pihak lain, kecuali bila diwajibkan oleh peraturan perundang-undangan.</p>
 
 <h2 id="luar-negeri">5. Penyimpanan di luar Indonesia</h2>
-<p>Data Savify disimpan di server Supabase di Sydney, Australia, dan notifikasi push melewati infrastruktur Google.
+<p>Data Savify disimpan di server Supabase di Sydney, Australia, sedangkan notifikasi push dan email akun melewati
+infrastruktur Google.
 Dengan menyetujui kebijakan ini saat mendaftar, Anda menyetujui transfer data pribadi ke luar wilayah Indonesia
-untuk tujuan di atas (UU PDP Pasal 56). Data dikirim melalui koneksi terenkripsi (HTTPS).</p>
+untuk tujuan di atas (UU PDP Pasal 56). Aplikasi dan halaman Savify mengirim data melalui koneksi terenkripsi
+(HTTPS). Email akun dikirim ke Gmail melalui koneksi terenkripsi (TLS), dan pengirimannya ke penyedia email Anda
+terenkripsi bila penyedia itu mendukungnya.</p>
 
 <h2 id="retensi">6. Berapa lama data disimpan</h2>
 <ul>
@@ -103,6 +109,7 @@ ada di cadangan sampai cadangan itu terhapus, yaitu sekitar satu tahun (sebulan 
 bulanan yang terlewat). Cadangan hanya dipakai untuk memulihkan layanan setelah bencana.</li>
 <li>Supabase juga menyimpan catatan masuk dan keluar di log platformnya sampai masa simpan log itu habis; pengelola
 tidak dapat menghapusnya lebih awal.</li>
+<li>Salinan email akun di akun Gmail pengirim disimpan sampai pengelola menghapusnya.</li>
 </ul>
 
 <h2 id="hapus-akun">7. Menghapus akun</h2>
@@ -114,7 +121,8 @@ keamanan, pilihan notifikasi, file ekspor beserta catatannya, undangan yang Anda
 Anda baca, notifikasi yang ditujukan hanya kepada Anda, dan catatan audit masuk Anda di Supabase Auth.</p>
 <p><strong>Yang tetap:</strong> catatan keluarga yang pernah Anda catat (transaksi, rencana, transaksi rutin, dan
 pengingat) tetap ada untuk anggota lain, dengan nama Anda di keluarga diikuti "(mantan anggota)". Notifikasi untuk
-seluruh keluarga juga tetap ada.</p>
+seluruh keluarga juga tetap ada. Salinan email akun yang pernah dikirim kepada Anda tetap ada di akun Gmail
+pengirim sampai pengelola menghapusnya (bagian 6).</p>
 <p>Bila Anda anggota aktif terakhir di keluarga, keluarga itu beserta seluruh catatannya ikut dihapus. Bila Anda
 satu-satunya owner dan masih ada anggota lain, Anda memilih anggota yang menggantikan peran owner.</p>
 <p>Savify menyimpan penanda berisi hanya ID akun dan waktu penghapusan, tanpa data pribadi lain, agar akun yang
@@ -137,7 +145,9 @@ akun Anda.</p>
 
 <h2 id="keamanan">9. Keamanan</h2>
 <ul>
-<li>Semua data dikirim melalui koneksi terenkripsi (HTTPS).</li>
+<li>Aplikasi dan halaman Savify mengirim semua data melalui koneksi terenkripsi (HTTPS). Email akun dikirim ke Gmail
+melalui koneksi terenkripsi (TLS); pengirimannya ke penyedia email Anda terenkripsi bila penyedia itu
+mendukungnya.</li>
 <li>Database membatasi akses per keluarga dan per peran, sehingga satu keluarga tidak dapat membaca data keluarga
 lain.</li>
 <li>Kunci aplikasi (PIN atau biometrik) dapat melindungi aplikasi di perangkat Anda.</li>
